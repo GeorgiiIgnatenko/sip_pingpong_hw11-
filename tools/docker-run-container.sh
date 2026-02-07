@@ -1,0 +1,7 @@
+#!/bin/bash
+
+docker run --network host -e TZ=Asia/Novosibirsk -it --rm sip_pingpong_hw11
+
+
+
+
